@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kulluru Prasanth | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+header h1{
+    font-size:48px;
+}
+
+header p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+nav{
+    background:#1e293b;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+h2{
+    color:#0f172a;
+    margin-bottom:20px;
+    border-bottom:3px solid #2563eb;
+    display:inline-block;
+    padding-bottom:8px;
+}
+
+.about p{
+    font-size:18px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.skill{
+    background:#2563eb;
+    color:white;
+    padding:15px;
+    text-align:center;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.contact{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.contact p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+button{
+    margin-top:20px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Kulluru Prasanth</h1>
+    <p>Full Stack Web Developer</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="about">
+    <h2>About Me</h2>
+
+    <p>
+        Hello! I'm <strong>Kulluru Prasanth</strong>, a passionate Full Stack Web Developer
+        who enjoys creating modern, responsive, and user-friendly websites.
+        I have strong knowledge of web development technologies and enjoy
+        solving real-world problems through software development.
+    </p>
+</section>
+
+<section id="skills">
+
+<h2>Professional Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML5</div>
+
+<div class="skill">CSS3</div>
+
+<div class="skill">JavaScript</div>
+
+<div class="skill">React.js</div>
+
+<div class="skill">Bootstrap</div>
+
+<div class="skill">Node.js</div>
+
+<div class="skill">Express.js</div>
+
+<div class="skill">Python</div>
+
+<div class="skill">Java</div>
+
+<div class="skill">SQL</div>
+
+<div class="skill">Git & GitHub</div>
+
+<div class="skill">Responsive Web Design</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<div class="contact">
+
+<p><strong>Name:</strong> Kulluru Prasanth</p>
+
+<p><strong>Phone:</strong> +91-9876543210</p>
+
+<p><strong>Email:</strong> prasanth@example.com</p>
+
+<p><strong>Location:</strong> India</p>
+
+<button onclick="message()">Hire Me</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Kulluru Prasanth | All Rights Reserved</p>
+
+</footer>
+
+<script>
+function message(){
+    alert("Thank you for visiting my portfolio!");
+}
+</script>
+
+</body>
+</html>
